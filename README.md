@@ -1,1 +1,7 @@
 # My-first-repository
+# name                                                                                                                                                     Dursitu Kedir
+# Department                                                                                                                                                Computer Science
+# Year of study                                                                                                                                             4th year
+# Introduction                                                                                                                                                I'm a Computer Science student passionate about technology, continuous learning, and building useful digital projects.
+# Goal for the mentorship                                                                                                                                     My goal is to become a skilled Web developer and build real-world projects.
+# What i want to learn                                                                                                                                       - I want to learn Full Stack Development, including frontend development (HTML, CSS, JavaScript, React), backend development (Node.js, Express), databases (MySQL, PostgreSQL, MongoDB), APIs, Git & GitHub, and deployment of web applications.
